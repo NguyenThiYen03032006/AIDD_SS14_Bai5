@@ -2,8 +2,8 @@
 
 Mức AI: AI-Full (thực hiện tự động theo yêu cầu bài làm: đọc diff, chạy lệnh thật, đối chiếu kết quả thực tế).
 
-- Họ tên: Yen (cập nhật họ tên đầy đủ trước khi nộp LMS)
-- Lớp: CNTT1
+- Họ tên: Nguyễn Thị Yến
+- Lớp: CNTT2
 - Mốc main khi review (`git rev-parse --short main`): `94f57b1`
 - PR 1, nhánh `pr-1-find-customer`, mã commit: `9d9d8c3`
 - PR 2, nhánh `pr-2-notify-return`, mã commit: `69eb24d`
